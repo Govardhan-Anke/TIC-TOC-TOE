@@ -3,3 +3,7 @@ Fruits
 Apple
 Mango
 kiwi
+
+// updates
+Watermelon
+orange
